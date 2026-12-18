@@ -1,0 +1,15 @@
+{
+  "source_type": "supplied_record",
+  "patents": [
+    {
+      "grant_number": "US 10,987,654 B1",
+      "title": "Lithium metal anode protection layer (second source)",
+      "legal_status": {
+        "value": "Expired",
+        "date": "2023-06-30"
+      },
+      "legal_status_source": "supplied record (not an official register)",
+      "abstract": "Supplied legal-status note that disagrees with the first record."
+    }
+  ]
+}

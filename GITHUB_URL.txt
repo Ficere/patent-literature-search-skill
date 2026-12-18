@@ -1,0 +1,2 @@
+https://github.com/Ficere/patent-literature-search-skill
+SKILL.md

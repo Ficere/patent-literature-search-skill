@@ -1,0 +1,149 @@
+{
+  "sources": [
+    {
+      "doc_id": "US11123456B2",
+      "source_file": "US11123456B2.pdf",
+      "doc_type": "patent_facsimile",
+      "source_type": "official_facsimile",
+      "license": "not specified in provided materials",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "public official document: bibliographic fields and short claim excerpts; quote within the task",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "US20210099999A1",
+      "source_file": "US20210099999A1.pdf",
+      "doc_type": "patent_facsimile",
+      "source_type": "official_facsimile",
+      "license": "not specified in provided materials",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "public official document: bibliographic fields and short claim excerpts; quote within the task",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "WO2021123456A1",
+      "source_file": "WO2021123456A1.pdf",
+      "doc_type": "patent_facsimile",
+      "source_type": "official_facsimile",
+      "license": "not specified in provided materials",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "public official document: bibliographic fields and short claim excerpts; quote within the task",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "US10987654B1",
+      "source_file": "legal_notes.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "not specified in provided materials",
+      "tier": "yellow",
+      "tier_label": "yellow - usable with limits (short excerpts / task scope only)",
+      "allowed_display": "provided record without an explicit licence: fields and short excerpts for this task only; do not redistribute",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "DOC-paper_cathode",
+      "source_file": "paper_cathode.txt",
+      "doc_type": "scientific_paper",
+      "source_type": "scientific_paper",
+      "license": "not specified in provided materials",
+      "tier": "yellow",
+      "tier_label": "yellow - usable with limits (short excerpts / task scope only)",
+      "allowed_display": "provided comparison paper without an explicit licence: short excerpts only; check the publisher licence before reuse",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "DOC-paper_review",
+      "source_file": "paper_review.txt",
+      "doc_type": "scientific_paper",
+      "source_type": "scientific_paper",
+      "license": "not specified in provided materials",
+      "tier": "yellow",
+      "tier_label": "yellow - usable with limits (short excerpts / task scope only)",
+      "allowed_display": "provided comparison paper without an explicit licence: short excerpts only; check the publisher licence before reuse",
+      "access": "provided in /input; no live retrieval performed",
+      "note": "licence/terms not stated in the provided materials; default conservative tier applied"
+    },
+    {
+      "doc_id": "US11123456B2#2",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    },
+    {
+      "doc_id": "US20210123456A1",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    },
+    {
+      "doc_id": "EP3456789A1",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    },
+    {
+      "doc_id": "WO2021123456A1#2",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    },
+    {
+      "doc_id": "US20210888888A1",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    },
+    {
+      "doc_id": "US10987654B1#2",
+      "source_file": "patent_records.json",
+      "doc_type": "patent_record",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "tier": "green",
+      "tier_label": "green - usable with attribution and quotes",
+      "allowed_display": "provided record with stated terms: fields and short excerpts within the task; do not redistribute beyond stated terms",
+      "access": "provided in /input; no live retrieval performed",
+      "note": null
+    }
+  ],
+  "policy": "green = usable with attribution and quotes; yellow = short excerpts / task scope only; red = metadata only"
+}

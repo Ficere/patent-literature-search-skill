@@ -1,0 +1,159 @@
+{
+  "query_date": "not_recorded (corpus as provided)",
+  "scope": "Search runs over the finite corpus extracted from the provided /input files only. No live patent database or web search was performed; observed family links are not exhaustive; legal status is reported only from official-register data present in the corpus.",
+  "corpus_fingerprint": "8680a9345eae224b3dc1cf0436e9c16d06de715f5fd31f7d3bd06f43a98196f3",
+  "entries": [
+    {
+      "query_id": "Q1",
+      "type": "number",
+      "input": "US 2021/0123456 A1",
+      "normalized": "US20210123456A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": "publication number"
+    },
+    {
+      "query_id": "Q2",
+      "type": "number",
+      "input": "US 16/123,456",
+      "normalized": "US16/123456",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": "application number"
+    },
+    {
+      "query_id": "Q3",
+      "type": "number",
+      "input": "US 11,123,456 B2",
+      "normalized": "US11123456B2",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 5,
+      "no_hit": false,
+      "note": "grant number"
+    },
+    {
+      "query_id": "Q4",
+      "type": "number",
+      "input": "WO2021123456A1",
+      "normalized": "WO2021123456A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 2,
+      "no_hit": false,
+      "note": "OCR-merged WO number"
+    },
+    {
+      "query_id": "Q5",
+      "type": "number",
+      "input": "US 2021/0888888 A1",
+      "normalized": "US20210888888A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 1,
+      "no_hit": false,
+      "note": "mis-filed number kind"
+    },
+    {
+      "query_id": "Q6",
+      "type": "topic",
+      "input": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "normalized": null,
+      "terms": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "synonyms": {
+        "solid electrolyte": [
+          "solid-state electrolyte"
+        ]
+      },
+      "ipc": [
+        "H01M10"
+      ],
+      "assignee": null,
+      "scope": "patents",
+      "top_k": 10,
+      "n_docs_considered": 5,
+      "n_results": 5,
+      "no_hit": false,
+      "note": null
+    },
+    {
+      "query_id": "Q7",
+      "type": "topic",
+      "input": [
+        "cathode active material",
+        "nickel"
+      ],
+      "normalized": null,
+      "terms": [
+        "cathode active material",
+        "nickel"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": 5,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": null
+    },
+    {
+      "query_id": "Q8",
+      "type": "topic",
+      "input": [
+        "perovskite",
+        "solar cell"
+      ],
+      "normalized": null,
+      "terms": [
+        "perovskite",
+        "solar cell"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": 5,
+      "n_docs_considered": 12,
+      "n_results": 0,
+      "no_hit": true,
+      "note": null
+    }
+  ]
+}

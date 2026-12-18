@@ -1,0 +1,317 @@
+{
+  "patents": {
+    "US11123456B2": {
+      "doc_id": "US11123456B2",
+      "doc_type": "patent_facsimile",
+      "observed_links": [
+        {
+          "to": "US16/123456",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row1",
+          "target_in_corpus": [
+            "US11123456B2#2",
+            "US20210123456A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "EP201912345",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row0",
+          "target_in_corpus": [
+            "EP3456789A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        }
+      ],
+      "numbers": [
+        "US11123456B2"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US20210099999A1": {
+      "doc_id": "US20210099999A1",
+      "doc_type": "patent_facsimile",
+      "observed_links": [],
+      "numbers": [
+        "US20210099999A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "WO2021123456A1": {
+      "doc_id": "WO2021123456A1",
+      "doc_type": "patent_facsimile",
+      "observed_links": [],
+      "numbers": [
+        "WO2021123456A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US10987654B1": {
+      "doc_id": "US10987654B1",
+      "doc_type": "patent_record",
+      "observed_links": [],
+      "numbers": [
+        "US10987654B1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "DOC-paper_cathode": {
+      "doc_id": "DOC-paper_cathode",
+      "doc_type": "scientific_paper",
+      "observed_links": [],
+      "numbers": [],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "DOC-paper_review": {
+      "doc_id": "DOC-paper_review",
+      "doc_type": "scientific_paper",
+      "observed_links": [],
+      "numbers": [
+        "US11123456B2"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US11123456B2#2": {
+      "doc_id": "US11123456B2#2",
+      "doc_type": "patent_record",
+      "observed_links": [
+        {
+          "to": "US20210123456A1",
+          "relation": "family_or_related",
+          "anchor": "patent_records.json#row0",
+          "target_in_corpus": [
+            "US11123456B2#2",
+            "US20210123456A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "EP3456789A1",
+          "relation": "family_or_related",
+          "anchor": "patent_records.json#row0",
+          "target_in_corpus": [
+            "EP3456789A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "US16/123456",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row1",
+          "target_in_corpus": [
+            "US11123456B2#2",
+            "US20210123456A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "EP201912345",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row2",
+          "target_in_corpus": [
+            "EP3456789A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        }
+      ],
+      "numbers": [
+        "US11123456B2",
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US20210123456A1": {
+      "doc_id": "US20210123456A1",
+      "doc_type": "patent_record",
+      "observed_links": [
+        {
+          "to": "US11123456B2",
+          "relation": "family_or_related",
+          "anchor": "patent_records.json#row1",
+          "target_in_corpus": [
+            "US11123456B2",
+            "DOC-paper_review",
+            "US11123456B2#2"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "US11123456B2",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row0",
+          "target_in_corpus": [
+            "US11123456B2",
+            "DOC-paper_review",
+            "US11123456B2#2"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "EP201912345",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row2",
+          "target_in_corpus": [
+            "EP3456789A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        }
+      ],
+      "numbers": [
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "EP3456789A1": {
+      "doc_id": "EP3456789A1",
+      "doc_type": "patent_record",
+      "observed_links": [
+        {
+          "to": "US20210123456A1",
+          "relation": "family_or_related",
+          "anchor": "patent_records.json#row2",
+          "target_in_corpus": [
+            "US11123456B2#2",
+            "US20210123456A1"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        },
+        {
+          "to": "US11123456B2",
+          "relation": "reverse_of_observed_link",
+          "anchor": "patent_records.json#row0",
+          "target_in_corpus": [
+            "US11123456B2",
+            "DOC-paper_review",
+            "US11123456B2#2"
+          ],
+          "note": "observed in the provided corpus; not an exhaustive family determination"
+        }
+      ],
+      "numbers": [
+        "EP201912345",
+        "EP3456789A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "WO2021123456A1#2": {
+      "doc_id": "WO2021123456A1#2",
+      "doc_type": "patent_record",
+      "observed_links": [],
+      "numbers": [
+        "WO2020123456A1",
+        "WO2021123456A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US20210888888A1": {
+      "doc_id": "US20210888888A1",
+      "doc_type": "patent_record",
+      "observed_links": [],
+      "numbers": [
+        "US17/555000",
+        "US20210888888A1"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    },
+    "US10987654B1#2": {
+      "doc_id": "US10987654B1#2",
+      "doc_type": "patent_record",
+      "observed_links": [],
+      "numbers": [
+        "US10987654B1",
+        "US15/987654"
+      ],
+      "coverage": "observed links and shared numbers in the provided corpus only; not exhaustive",
+      "simple_vs_extended": "not_determined_from_provided_corpus",
+      "claim_scope_equal": "not_asserted",
+      "note": "Family membership does not imply equal claim scope; different jurisdictions/versions can have different claims. Links were not checked against an official family register."
+    }
+  },
+  "observed_overlaps": [
+    {
+      "number": "US11123456B2",
+      "doc_ids": [
+        "US11123456B2",
+        "DOC-paper_review",
+        "US11123456B2#2"
+      ],
+      "note": "documents share this normalised number in the provided corpus"
+    },
+    {
+      "number": "WO2021123456A1",
+      "doc_ids": [
+        "WO2021123456A1",
+        "WO2021123456A1#2"
+      ],
+      "note": "documents share this normalised number in the provided corpus"
+    },
+    {
+      "number": "US10987654B1",
+      "doc_ids": [
+        "US10987654B1",
+        "US10987654B1#2"
+      ],
+      "note": "documents share this normalised number in the provided corpus"
+    },
+    {
+      "number": "US16/123456",
+      "doc_ids": [
+        "US11123456B2#2",
+        "US20210123456A1"
+      ],
+      "note": "documents share this normalised number in the provided corpus"
+    },
+    {
+      "number": "US20210123456A1",
+      "doc_ids": [
+        "US11123456B2#2",
+        "US20210123456A1"
+      ],
+      "note": "documents share this normalised number in the provided corpus"
+    }
+  ],
+  "coverage": "observed links and shared normalised numbers in the provided corpus only; not exhaustive",
+  "simple_vs_extended": "not_determined_from_provided_corpus",
+  "claim_scope_equal": "not_asserted",
+  "caveats": [
+    "Observed links are taken from supplied family metadata and text mentions; they do not establish the full simple or extended family.",
+    "Family membership or shared priority does not establish equal claim scope across members or jurisdictions.",
+    "Equal claim scope was NOT assessed; compare source-located claim versions before drawing scope conclusions."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "n_queries": 8,
+  "n_documents": 12,
+  "n_patents": 10,
+  "n_candidate_rows": 22,
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "number",
+      "n_results": 3,
+      "no_hit": false
+    },
+    {
+      "id": "Q2",
+      "type": "number",
+      "n_results": 3,
+      "no_hit": false
+    },
+    {
+      "id": "Q3",
+      "type": "number",
+      "n_results": 5,
+      "no_hit": false
+    },
+    {
+      "id": "Q4",
+      "type": "number",
+      "n_results": 2,
+      "no_hit": false
+    },
+    {
+      "id": "Q5",
+      "type": "number",
+      "n_results": 1,
+      "no_hit": false
+    },
+    {
+      "id": "Q6",
+      "type": "topic",
+      "n_results": 5,
+      "no_hit": false
+    },
+    {
+      "id": "Q7",
+      "type": "topic",
+      "n_results": 3,
+      "no_hit": false
+    },
+    {
+      "id": "Q8",
+      "type": "topic",
+      "n_results": 0,
+      "no_hit": true
+    }
+  ],
+  "patents": [
+    {
+      "doc_id": "US11123456B2",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 2,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "US20210099999A1",
+      "legal_status": "unknown",
+      "claims": 0,
+      "family_links": 0,
+      "evidence_strength": "low"
+    },
+    {
+      "doc_id": "WO2021123456A1",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 0,
+      "evidence_strength": "medium"
+    },
+    {
+      "doc_id": "US10987654B1",
+      "legal_status": "supplied_unverified",
+      "claims": 0,
+      "family_links": 0,
+      "evidence_strength": "medium"
+    },
+    {
+      "doc_id": "US11123456B2#2",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 4,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "US20210123456A1",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 3,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "EP3456789A1",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 2,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "WO2021123456A1#2",
+      "legal_status": "unknown",
+      "claims": 1,
+      "family_links": 0,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "US20210888888A1",
+      "legal_status": "supplied_unverified",
+      "claims": 1,
+      "family_links": 0,
+      "evidence_strength": "high"
+    },
+    {
+      "doc_id": "US10987654B1#2",
+      "legal_status": "supplied_unverified",
+      "claims": 1,
+      "family_links": 0,
+      "evidence_strength": "high"
+    }
+  ],
+  "source_tiers": {
+    "green": 9,
+    "yellow": 3
+  },
+  "caveats": [
+    "finite provided corpus",
+    "not exhaustive",
+    "claim scope",
+    "not a legal opinion"
+  ]
+}

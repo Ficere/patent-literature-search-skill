@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "file": "US11123456B2.pdf",
+      "kind": "pdf",
+      "doc_id": "US11123456B2",
+      "type": "patent_facsimile",
+      "method": "builtin-simple-pdf",
+      "flags": [],
+      "pages": 1,
+      "blocks": 1,
+      "claims": 3
+    },
+    {
+      "file": "US20210099999A1.pdf",
+      "kind": "pdf",
+      "doc_id": "US20210099999A1",
+      "type": "patent_facsimile",
+      "method": "none",
+      "flags": [
+        "no_pdf_text_route_succeeded",
+        "text_layer_empty_or_tiny",
+        "needs_ocr"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "claims": 0
+    },
+    {
+      "file": "WO2021123456A1.pdf",
+      "kind": "pdf",
+      "doc_id": "WO2021123456A1",
+      "type": "patent_facsimile",
+      "method": "builtin-simple-pdf",
+      "flags": [],
+      "pages": 1,
+      "blocks": 1,
+      "claims": 2
+    },
+    {
+      "file": "legal_notes.json",
+      "kind": "record",
+      "row": 0,
+      "doc_id": "US10987654B1",
+      "type": "patent_record",
+      "numbers": [
+        "US10987654B1"
+      ],
+      "claims": 0
+    },
+    {
+      "file": "paper_cathode.txt",
+      "kind": "text",
+      "doc_id": "DOC-paper_cathode",
+      "type": "scientific_paper",
+      "blocks": 2
+    },
+    {
+      "file": "paper_review.txt",
+      "kind": "text",
+      "doc_id": "DOC-paper_review",
+      "type": "scientific_paper",
+      "blocks": 3
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 0,
+      "doc_id": "US11123456B2",
+      "type": "patent_record",
+      "numbers": [
+        "US11123456B2",
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "claims": 3
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 1,
+      "doc_id": "US20210123456A1",
+      "type": "patent_record",
+      "numbers": [
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "claims": 2
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 2,
+      "doc_id": "EP3456789A1",
+      "type": "patent_record",
+      "numbers": [
+        "EP201912345",
+        "EP3456789A1"
+      ],
+      "claims": 2
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 3,
+      "doc_id": "WO2021123456A1",
+      "type": "patent_record",
+      "numbers": [
+        "WO2020123456A1",
+        "WO2021123456A1"
+      ],
+      "claims": 2
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 4,
+      "doc_id": "US20210888888A1",
+      "type": "patent_record",
+      "numbers": [
+        "US17/555000",
+        "US20210888888A1"
+      ],
+      "claims": 2
+    },
+    {
+      "file": "patent_records.json",
+      "kind": "record",
+      "row": 5,
+      "doc_id": "US10987654B1",
+      "type": "patent_record",
+      "numbers": [
+        "US10987654B1",
+        "US15/987654"
+      ],
+      "claims": 2
+    }
+  ]
+}

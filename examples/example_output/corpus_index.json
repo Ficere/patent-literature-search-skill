@@ -1,0 +1,264 @@
+{
+  "n_documents": 12,
+  "by_type": {
+    "patent_facsimile": 3,
+    "patent_record": 7,
+    "scientific_paper": 2
+  },
+  "documents": [
+    {
+      "doc_id": "US11123456B2",
+      "type": "patent_facsimile",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "source_file": "US11123456B2.pdf",
+      "source_type": "official_facsimile",
+      "license": null,
+      "numbers": [
+        "US11123456B2"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 3,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "builtin-simple-pdf",
+        "flags": [],
+        "chars": 470,
+        "text_layer": "ok",
+        "needs_ocr": false
+      }
+    },
+    {
+      "doc_id": "US20210099999A1",
+      "type": "patent_facsimile",
+      "title": "US20210099999A1.pdf",
+      "source_file": "US20210099999A1.pdf",
+      "source_type": "official_facsimile",
+      "license": null,
+      "numbers": [
+        "US20210099999A1"
+      ],
+      "n_blocks": 0,
+      "claims_available": false,
+      "n_claims": 0,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "none",
+        "flags": [
+          "no_pdf_text_route_succeeded",
+          "text_layer_empty_or_tiny",
+          "needs_ocr"
+        ],
+        "chars": 0,
+        "text_layer": "none_or_insufficient",
+        "needs_ocr": true
+      }
+    },
+    {
+      "doc_id": "WO2021123456A1",
+      "type": "patent_facsimile",
+      "title": "Composite cathode active material for lithium batteries",
+      "source_file": "WO2021123456A1.pdf",
+      "source_type": "official_facsimile",
+      "license": null,
+      "numbers": [
+        "WO2021123456A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "builtin-simple-pdf",
+        "flags": [],
+        "chars": 354,
+        "text_layer": "ok",
+        "needs_ocr": false
+      }
+    },
+    {
+      "doc_id": "US10987654B1",
+      "type": "patent_record",
+      "title": "Lithium metal anode protection layer (second source)",
+      "source_file": "legal_notes.json",
+      "source_type": "supplied_record",
+      "license": null,
+      "numbers": [
+        "US10987654B1"
+      ],
+      "n_blocks": 1,
+      "claims_available": false,
+      "n_claims": 0,
+      "legal_status": "supplied_unverified",
+      "extraction": {
+        "method": "record_fields",
+        "flags": []
+      }
+    },
+    {
+      "doc_id": "DOC-paper_cathode",
+      "type": "scientific_paper",
+      "title": "Nickel-rich layered cathodes for lithium batteries",
+      "source_file": "paper_cathode.txt",
+      "source_type": "scientific_paper",
+      "license": null,
+      "numbers": [],
+      "n_blocks": 2,
+      "claims_available": false,
+      "n_claims": 0,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "text_file (utf-8-sig)",
+        "flags": [],
+        "chars": 176
+      }
+    },
+    {
+      "doc_id": "DOC-paper_review",
+      "type": "scientific_paper",
+      "title": "Solid-state electrolytes for lithium batteries: a review",
+      "source_file": "paper_review.txt",
+      "source_type": "scientific_paper",
+      "license": null,
+      "numbers": [
+        "US11123456B2"
+      ],
+      "n_blocks": 3,
+      "claims_available": false,
+      "n_claims": 0,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "text_file (utf-8-sig)",
+        "flags": [],
+        "chars": 339
+      }
+    },
+    {
+      "doc_id": "US11123456B2#2",
+      "type": "patent_record",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "US11123456B2",
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 3,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "record_fields",
+        "flags": [
+          "duplicate_doc_id_renamed"
+        ]
+      }
+    },
+    {
+      "doc_id": "US20210123456A1",
+      "type": "patent_record",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "record_fields",
+        "flags": []
+      }
+    },
+    {
+      "doc_id": "EP3456789A1",
+      "type": "patent_record",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "EP201912345",
+        "EP3456789A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "record_fields",
+        "flags": []
+      }
+    },
+    {
+      "doc_id": "WO2021123456A1#2",
+      "type": "patent_record",
+      "title": "Composite cathode active material for lithium batteries",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "WO2020123456A1",
+        "WO2021123456A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "unknown",
+      "extraction": {
+        "method": "record_fields",
+        "flags": [
+          "duplicate_doc_id_renamed"
+        ]
+      }
+    },
+    {
+      "doc_id": "US20210888888A1",
+      "type": "patent_record",
+      "title": "Solid electrolyte membrane and method of manufacture",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "US17/555000",
+        "US20210888888A1"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "supplied_unverified",
+      "extraction": {
+        "method": "record_fields",
+        "flags": []
+      }
+    },
+    {
+      "doc_id": "US10987654B1#2",
+      "type": "patent_record",
+      "title": "Lithium metal anode protection layer",
+      "source_file": "patent_records.json",
+      "source_type": "supplied_record",
+      "license": "CC-BY-4.0 (synthetic demo data)",
+      "numbers": [
+        "US10987654B1",
+        "US15/987654"
+      ],
+      "n_blocks": 1,
+      "claims_available": true,
+      "n_claims": 2,
+      "legal_status": "supplied_unverified",
+      "extraction": {
+        "method": "record_fields",
+        "flags": [
+          "duplicate_doc_id_renamed"
+        ]
+      }
+    }
+  ]
+}

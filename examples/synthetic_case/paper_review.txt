@@ -1,0 +1,5 @@
+Solid-state electrolytes for lithium batteries: a review
+
+Abstract: Solid-state electrolytes are promising for lithium batteries. This review compares garnet-type solid electrolyte compositions with polymer membranes and discusses US 11,123,456 B2 as an example.
+
+Introduction: solid electrolyte lithium conductivity remains a key challenge.

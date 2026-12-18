@@ -1,0 +1,886 @@
+{
+  "case_id": "SYN-PAT-01",
+  "status": "ok",
+  "summary": "8 queries over a finite corpus of 12 documents (10 patents); 22 candidate row(s); 1 no-hit query(ies); legal status counts {'unknown': 9, 'supplied_unverified': 3}; observed family links only (not exhaustive); claim scope not assessed; not a legal opinion.",
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "number",
+      "input": "US 2021/0123456 A1",
+      "canonical": "US20210123456A1",
+      "kind": "publication",
+      "parse_flags": [],
+      "candidates": [
+        {
+          "doc_id": "US11123456B2#2",
+          "matched_field": "publication_number",
+          "matched_canonical": "US20210123456A1",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row0"
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "matched_field": "publication_number",
+          "matched_canonical": "US20210123456A1",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row1"
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "matched_field": "family_link",
+          "matched_canonical": "US20210123456A1",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row2"
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q2",
+      "type": "number",
+      "input": "US 16/123,456",
+      "canonical": "US16/123456",
+      "kind": "application",
+      "parse_flags": [],
+      "candidates": [
+        {
+          "doc_id": "US11123456B2",
+          "matched_field": "family_link",
+          "matched_canonical": "US16/123456",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row1"
+        },
+        {
+          "doc_id": "US11123456B2#2",
+          "matched_field": "application_number",
+          "matched_canonical": "US16/123456",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row0"
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "matched_field": "application_number",
+          "matched_canonical": "US16/123456",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row1"
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q3",
+      "type": "number",
+      "input": "US 11,123,456 B2",
+      "canonical": "US11123456B2",
+      "kind": "grant",
+      "parse_flags": [],
+      "candidates": [
+        {
+          "doc_id": "US11123456B2",
+          "matched_field": "grant_number",
+          "matched_canonical": "US11123456B2",
+          "kind_confusion": false,
+          "anchor": "US11123456B2.pdf#p1"
+        },
+        {
+          "doc_id": "DOC-paper_review",
+          "matched_field": "text_mention",
+          "matched_canonical": "US11123456B2",
+          "kind_confusion": false,
+          "anchor": "paper_review.txt#p1#b1"
+        },
+        {
+          "doc_id": "US11123456B2#2",
+          "matched_field": "grant_number",
+          "matched_canonical": "US11123456B2",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row0"
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "matched_field": "family_link",
+          "matched_canonical": "US11123456B2",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row1"
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "matched_field": "family_link",
+          "matched_canonical": "US11123456B2",
+          "kind_confusion": false,
+          "anchor": "patent_records.json#row0"
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q4",
+      "type": "number",
+      "input": "WO2021123456A1",
+      "canonical": "WO2021123456A1",
+      "kind": "wo",
+      "parse_flags": [
+        "ocr_merged"
+      ],
+      "candidates": [
+        {
+          "doc_id": "WO2021123456A1",
+          "matched_field": "publication_number",
+          "matched_canonical": "WO2021123456A1",
+          "kind_confusion": true,
+          "anchor": "WO2021123456A1.pdf#p1"
+        },
+        {
+          "doc_id": "WO2021123456A1#2",
+          "matched_field": "publication_number",
+          "matched_canonical": "WO2021123456A1",
+          "kind_confusion": true,
+          "anchor": "patent_records.json#row3"
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q5",
+      "type": "number",
+      "input": "US 2021/0888888 A1",
+      "canonical": "US20210888888A1",
+      "kind": "publication",
+      "parse_flags": [],
+      "candidates": [
+        {
+          "doc_id": "US20210888888A1",
+          "matched_field": "grant_number",
+          "matched_canonical": "US20210888888A1",
+          "kind_confusion": true,
+          "anchor": "patent_records.json#row4"
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q6",
+      "type": "topic",
+      "terms": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "synonyms": {
+        "solid electrolyte": [
+          "solid-state electrolyte"
+        ]
+      },
+      "ipc": [
+        "H01M10"
+      ],
+      "candidates": [
+        {
+          "doc_id": "US11123456B2#2",
+          "score": 7.2,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "field": "title",
+              "anchor": "patent_records.json#row0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "field": "title",
+              "anchor": "patent_records.json#row0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ]
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "score": 7.2,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "field": "title",
+              "anchor": "patent_records.json#row1",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "field": "title",
+              "anchor": "patent_records.json#row1",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ]
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "score": 7.0,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "field": "title",
+              "anchor": "patent_records.json#row2",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "field": "title",
+              "anchor": "patent_records.json#row2",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ]
+        },
+        {
+          "doc_id": "US11123456B2",
+          "score": 6.8,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "field": "title",
+              "anchor": "US11123456B2.pdf#p1#b0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "field": "title",
+              "anchor": "US11123456B2.pdf#p1#b0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ]
+        },
+        {
+          "doc_id": "US10987654B1#2",
+          "score": 2.88,
+          "coverage": 0.5,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "lithium",
+              "field": "title",
+              "anchor": "patent_records.json#row5",
+              "snippet": "Lithium metal anode protection layer"
+            }
+          ]
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q7",
+      "type": "topic",
+      "terms": [
+        "cathode active material",
+        "nickel"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "candidates": [
+        {
+          "doc_id": "WO2021123456A1#2",
+          "score": 6.0,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "field": "title",
+              "anchor": "patent_records.json#row3",
+              "snippet": "Composite cathode active material for lithium batteries"
+            },
+            {
+              "term": "nickel",
+              "field": "abstract",
+              "anchor": "patent_records.json#row3",
+              "snippet": "A nickel-rich composite cathode active material for lithium batteries."
+            }
+          ]
+        },
+        {
+          "doc_id": "WO2021123456A1",
+          "score": 5.6,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "field": "title",
+              "anchor": "WO2021123456A1.pdf#p1#b0",
+              "snippet": "Composite cathode active material for lithium batteries"
+            },
+            {
+              "term": "nickel",
+              "field": "claims",
+              "anchor": "WO2021123456A1.pdf#p1#b0",
+              "snippet": "A composite cathode active material comprising a nickel-rich layered oxide."
+            }
+          ]
+        },
+        {
+          "doc_id": "DOC-paper_cathode",
+          "score": 4.2,
+          "coverage": 1.0,
+          "excluded": false,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "field": "description",
+              "anchor": "paper_cathode.txt#p1#b0",
+              "snippet": "Nickel-rich layered cathodes for lithium batteries Abstract: Nickel-rich cathode active materials increase energy density."
+            },
+            {
+              "term": "nickel",
+              "field": "title",
+              "anchor": "paper_cathode.txt#p1#b0",
+              "snippet": "Nickel-rich layered cathodes for lithium batteries"
+            }
+          ]
+        }
+      ],
+      "no_hit": false,
+      "no_hit_reason": null
+    },
+    {
+      "id": "Q8",
+      "type": "topic",
+      "terms": [
+        "perovskite",
+        "solar cell"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "candidates": [],
+      "no_hit": true,
+      "no_hit_reason": "no document in the provided corpus matched any query term under the scope/filters (corpus is finite; absence is not exhaustive)"
+    }
+  ],
+  "patents": [
+    {
+      "doc_id": "US11123456B2",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "doc_type": "patent_facsimile",
+      "numbers": [
+        "US11123456B2"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 3,
+      "family_links_observed": 2,
+      "evidence_strength": "high",
+      "flags": [
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "US20210099999A1",
+      "title": "US20210099999A1.pdf",
+      "doc_type": "patent_facsimile",
+      "numbers": [
+        "US20210099999A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": false,
+      "n_claims": 0,
+      "family_links_observed": 0,
+      "evidence_strength": "low",
+      "flags": [
+        "no_pdf_text_route_succeeded",
+        "text_layer_empty_or_tiny",
+        "needs_ocr",
+        "claims_not_available",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "WO2021123456A1",
+      "title": "Composite cathode active material for lithium batteries",
+      "doc_type": "patent_facsimile",
+      "numbers": [
+        "WO2021123456A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 0,
+      "evidence_strength": "medium",
+      "flags": [
+        "ocr_boundary_merged_number",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "US10987654B1",
+      "title": "Lithium metal anode protection layer (second source)",
+      "doc_type": "patent_record",
+      "numbers": [
+        "US10987654B1"
+      ],
+      "legal_status": {
+        "status": "supplied_unverified",
+        "value": "Expired",
+        "official": false,
+        "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it"
+      },
+      "claims_available": false,
+      "n_claims": 0,
+      "family_links_observed": 0,
+      "evidence_strength": "medium",
+      "flags": [
+        "legal_status_supplied_unverified"
+      ]
+    },
+    {
+      "doc_id": "US11123456B2#2",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "doc_type": "patent_record",
+      "numbers": [
+        "US11123456B2",
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 3,
+      "family_links_observed": 4,
+      "evidence_strength": "high",
+      "flags": [
+        "duplicate_doc_id_renamed",
+        "claims_section_heading_not_found",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "US20210123456A1",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "doc_type": "patent_record",
+      "numbers": [
+        "US16/123456",
+        "US20210123456A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 3,
+      "evidence_strength": "high",
+      "flags": [
+        "claims_section_heading_not_found",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "EP3456789A1",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "doc_type": "patent_record",
+      "numbers": [
+        "EP201912345",
+        "EP3456789A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 2,
+      "evidence_strength": "high",
+      "flags": [
+        "claims_section_heading_not_found",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "WO2021123456A1#2",
+      "title": "Composite cathode active material for lithium batteries",
+      "doc_type": "patent_record",
+      "numbers": [
+        "WO2020123456A1",
+        "WO2021123456A1"
+      ],
+      "legal_status": {
+        "status": "unknown",
+        "value": null,
+        "official": false,
+        "reason": "no legal status data in the provided corpus; current official legal status not verified"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 0,
+      "evidence_strength": "high",
+      "flags": [
+        "duplicate_doc_id_renamed",
+        "claims_section_heading_not_found",
+        "legal_status_unknown"
+      ]
+    },
+    {
+      "doc_id": "US20210888888A1",
+      "title": "Solid electrolyte membrane and method of manufacture",
+      "doc_type": "patent_record",
+      "numbers": [
+        "US17/555000",
+        "US20210888888A1"
+      ],
+      "legal_status": {
+        "status": "supplied_unverified",
+        "value": "Pending",
+        "official": false,
+        "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 0,
+      "evidence_strength": "high",
+      "flags": [
+        "claims_section_heading_not_found",
+        "legal_status_supplied_unverified"
+      ]
+    },
+    {
+      "doc_id": "US10987654B1#2",
+      "title": "Lithium metal anode protection layer",
+      "doc_type": "patent_record",
+      "numbers": [
+        "US10987654B1",
+        "US15/987654"
+      ],
+      "legal_status": {
+        "status": "supplied_unverified",
+        "value": "Active",
+        "official": false,
+        "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it"
+      },
+      "claims_available": true,
+      "n_claims": 2,
+      "family_links_observed": 0,
+      "evidence_strength": "high",
+      "flags": [
+        "duplicate_doc_id_renamed",
+        "claims_section_heading_not_found",
+        "legal_status_supplied_unverified"
+      ]
+    }
+  ],
+  "source_tiers": {
+    "green": 9,
+    "yellow": 3
+  },
+  "legal_summary": {
+    "counts": {
+      "unknown": 9,
+      "supplied_unverified": 3
+    },
+    "official_register_available": false,
+    "conflicts": [
+      {
+        "number": "US10987654B1",
+        "doc_ids": [
+          "US10987654B1",
+          "US10987654B1#2"
+        ],
+        "values": {
+          "Expired": [
+            {
+              "doc_id": "US10987654B1",
+              "status": "supplied_unverified",
+              "official": false,
+              "anchor": "legal_notes.json#row0"
+            }
+          ],
+          "Active": [
+            {
+              "doc_id": "US10987654B1#2",
+              "status": "supplied_unverified",
+              "official": false,
+              "anchor": "patent_records.json#row5"
+            }
+          ]
+        },
+        "note": "sources in the provided corpus disagree on legal status; treat as unresolved and verify at the official register"
+      }
+    ]
+  },
+  "risk_summary": {
+    "n": 111,
+    "high": 3
+  },
+  "artifacts": {
+    "candidate_set.csv": {
+      "sha256": "bea8fbed2b52560c90fa2009c5d6b37ec026fdc3bd4f0a36a7d590b02b312fb2",
+      "bytes": 7182
+    },
+    "claim_versions.json": {
+      "sha256": "1ad521e14a6ca2494c156a97e75a20273430f304381c81d7519072cd9c859714",
+      "bytes": 14764
+    },
+    "corpus.json": {
+      "sha256": "8680a9345eae224b3dc1cf0436e9c16d06de715f5fd31f7d3bd06f43a98196f3",
+      "bytes": 37783
+    },
+    "corpus_index.json": {
+      "sha256": "8b9448d52b7f448454df48cada71a4474d7dde9a454096c0ad1d993313730e06",
+      "bytes": 7056
+    },
+    "extract_log.json": {
+      "sha256": "54f031413b38770f2990f7e92d501415c4b0005a747376db5d7f9ff182adbd5d",
+      "bytes": 2907
+    },
+    "family_map.json": {
+      "sha256": "09b4643f863c3657035c385e9330bbe6517d8a055af525e520a2cae2591666e1",
+      "bytes": 12546
+    },
+    "findings.json": {
+      "sha256": "097df6846c14bc710a8bc7d645af51dfc7f3bd232c454b5c05ba2ca19a8c1043",
+      "bytes": 194693
+    },
+    "legal_status.json": {
+      "sha256": "cf5bf9f6de69d657c726e58af4540d2c73d6e5bf05d44fa0ad63cf9f5708c79d",
+      "bytes": 5156
+    },
+    "query_log.json": {
+      "sha256": "04c840baf04d830a580ba4ca75350b3b45bd18b4656435cc279e1d48b95d47cf",
+      "bytes": 3725
+    },
+    "report_claims.json": {
+      "sha256": "acf9e13053fa4c964f803dbddf05d9fed1b5e7d17b19845efbf7f71f09ee436f",
+      "bytes": 2704
+    },
+    "reproduce.sh": {
+      "sha256": "db7660b776f48ba4bfc1f7fd932bf971d67c002c771cbb96f98dadda68b65f13",
+      "bytes": 1283
+    },
+    "risk_register.json": {
+      "sha256": "75f4ef99a5ec8ad07df70602bb313c61d61490d9da95997b82fdde632883926e",
+      "bytes": 33012
+    },
+    "search_audit.md": {
+      "sha256": "8793c3b1c79d1b0fc6df61d6e282e282fae24f9dc9f198e504da866fcd8e6359",
+      "bytes": 616
+    },
+    "search_report.md": {
+      "sha256": "6d36c4b2e794c3869f1de077f9697717f3bc8ab64b61f3ae5f834ae4b0f85670",
+      "bytes": 77012
+    },
+    "search_results.json": {
+      "sha256": "434b3278c078155e9eaece95060a0fcb291873c7723ebff81381eaf1220dee4a",
+      "bytes": 37265
+    },
+    "source_log.json": {
+      "sha256": "abe7e86a46c1e56d3599371e78d2ca0520562cb40129da20236a47e0a7a4b8fd",
+      "bytes": 7136
+    }
+  },
+  "sources": {
+    "input_dir": "input",
+    "task_md_sha256": "307d1851f492eb9e0e4f0fd8dd3e8332fe45c35e622d3b2eb88c9889e117e4c5",
+    "files": [
+      {
+        "name": "US11123456B2.pdf",
+        "relpath": "US11123456B2.pdf",
+        "path": "input/US11123456B2.pdf",
+        "kind": "pdf",
+        "suffix": ".pdf",
+        "bytes": 1172,
+        "sha256": "4b9e11d7b6c3100036ae39fd27b23becaf64d46a09264cb28dead1f9b9b73f0d",
+        "pdf_pages_guess": 1,
+        "encrypted_hint": false
+      },
+      {
+        "name": "US20210099999A1.pdf",
+        "relpath": "US20210099999A1.pdf",
+        "path": "input/US20210099999A1.pdf",
+        "kind": "pdf",
+        "suffix": ".pdf",
+        "bytes": 450,
+        "sha256": "903a389433ddbbd7b3227e48e05d94ed446aed890679ef991492b68467cec705",
+        "pdf_pages_guess": 1,
+        "encrypted_hint": false
+      },
+      {
+        "name": "WO2021123456A1.pdf",
+        "relpath": "WO2021123456A1.pdf",
+        "path": "input/WO2021123456A1.pdf",
+        "kind": "pdf",
+        "suffix": ".pdf",
+        "bytes": 986,
+        "sha256": "efb42f7d37c8ff3bd651f2a6ac085cbbf7be82593952731aace3fedbf9f2e20a",
+        "pdf_pages_guess": 1,
+        "encrypted_hint": false
+      },
+      {
+        "name": "legal_notes.json",
+        "relpath": "legal_notes.json",
+        "path": "input/legal_notes.json",
+        "kind": "record",
+        "suffix": ".json",
+        "bytes": 433,
+        "sha256": "9507a4cee37060f3caca1ebd2381ed6c6643f34cfd9b89dd04a6b4fc13db0f5b"
+      },
+      {
+        "name": "paper_cathode.txt",
+        "relpath": "paper_cathode.txt",
+        "path": "input/paper_cathode.txt",
+        "kind": "text",
+        "suffix": ".txt",
+        "bytes": 178,
+        "sha256": "2392e7da8d453e891f953a7c7c6010fdcf0f6eae4e03c21aafac1d69f2f5bc23"
+      },
+      {
+        "name": "paper_review.txt",
+        "relpath": "paper_review.txt",
+        "path": "input/paper_review.txt",
+        "kind": "text",
+        "suffix": ".txt",
+        "bytes": 342,
+        "sha256": "6bd740fcf2a27a51b363a3f2eba58940103b2c701cba87d093983562336a9cae"
+      },
+      {
+        "name": "patent_records.json",
+        "relpath": "patent_records.json",
+        "path": "input/patent_records.json",
+        "kind": "record",
+        "suffix": ".json",
+        "bytes": 4584,
+        "sha256": "7259f000efc294f075c3e644f2e04adbd62330a99c45f89b31d16f97a5582788"
+      },
+      {
+        "name": "task.md",
+        "relpath": "task.md",
+        "path": "input/task.md",
+        "kind": "other",
+        "suffix": ".md",
+        "bytes": 167,
+        "sha256": "307d1851f492eb9e0e4f0fd8dd3e8332fe45c35e622d3b2eb88c9889e117e4c5"
+      }
+    ],
+    "query_date": "not_recorded (corpus as provided)",
+    "scope": "Search runs over the finite corpus extracted from the provided /input files only. No live patent database or web search was performed; observed family links are not exhaustive; legal status is reported only from official-register data present in the corpus."
+  },
+  "quality": {
+    "validation": {
+      "pass": 14,
+      "warn": 1,
+      "fail": 0
+    },
+    "validation_passed": true,
+    "fails": []
+  },
+  "uncertainty": [
+    "finite provided corpus only; absence of a hit is not evidence of non-existence",
+    "family links are observed links only; simple vs extended family not determined; equal claim scope not assessed",
+    "legal status unknown or supplied_unverified unless official-register data was present in the corpus; no live status lookup",
+    "claim text may come from OCR-merged or inferred boundaries where flagged",
+    "US11123456B2: unknown",
+    "US20210099999A1: unknown",
+    "WO2021123456A1: unknown",
+    "US10987654B1: supplied_unverified",
+    "US11123456B2#2: unknown",
+    "US20210123456A1: unknown",
+    "EP3456789A1: unknown",
+    "WO2021123456A1#2: unknown",
+    "US20210888888A1: supplied_unverified",
+    "US10987654B1#2: supplied_unverified"
+  ],
+  "limitations": [
+    "The search covers only the finite corpus extracted from the provided /input files; no live patent database or web search was performed, so absence of a hit is not evidence that a patent family, publication or prior art does not exist.",
+    "Observed family links and shared numbers come from the provided metadata/text and are not exhaustive; simple vs extended family was not determined; equal claim scope across family members/jurisdictions was NOT assessed.",
+    "Legal status is unknown or supplied_unverified unless official-register data was present in the corpus; no current status was looked up; status dates are as provided.",
+    "Claim text is quoted from the source located in the corpus; OCR-merged or inferred claim boundaries are flagged and must be checked against the official document.",
+    "Coverage of scientific comparison papers is limited to those provided; the topic queries are keyword/synonym/IPC based and were not validated against a live database.",
+    "This output is a retrieval and verification record, not a legal opinion: it does not provide infringement, freedom-to-operate, validity or patentability conclusions and does not replace a patent attorney.",
+    "Source licence/terms were used as stated in the provided materials; where terms were not stated, a conservative yellow/red tier is applied and full-text redistribution is not permitted."
+  ],
+  "contract_missing": [],
+  "change_log": [
+    {
+      "step": "discover_case",
+      "note": "8 input file(s)"
+    },
+    {
+      "step": "extract_corpus",
+      "note": "12 documents ({'patent_facsimile': 3, 'patent_record': 7, 'scientific_paper': 2})"
+    },
+    {
+      "step": "search_corpus",
+      "note": "8 queries, 22 candidate row(s)"
+    },
+    {
+      "step": "assemble_findings",
+      "note": "10 patent dossier(s), 111 risk(s)"
+    },
+    {
+      "step": "validate_outputs",
+      "note": "pass=14 warn=1 fail=0"
+    },
+    {
+      "step": "assemble_outputs",
+      "note": "contract files copied; result.json written"
+    }
+  ],
+  "run": {
+    "skill": "patent-literature-search",
+    "generator": "assemble_outputs.py",
+    "python": "3.14.6",
+    "deterministic": true,
+    "reproduce": "bash /app/output/reproduce.sh"
+  },
+  "report": "search_report.md",
+  "candidates": "candidate_set.csv",
+  "findings": "findings.json",
+  "legal_status": "legal_status.json",
+  "code": "reproduce.sh",
+  "audit": "search_audit.md",
+  "output_contract_values": {
+    "report": "search_report.md",
+    "candidates": "candidate_set.csv",
+    "findings": "findings.json",
+    "legal_status": "legal_status.json",
+    "code": "reproduce.sh",
+    "audit": "search_audit.md"
+  },
+  "output_contract": {
+    "report": "search_report.md",
+    "candidates": "candidate_set.csv",
+    "findings": "findings.json",
+    "legal_status": "legal_status.json",
+    "code": "reproduce.sh",
+    "audit": "search_audit.md"
+  }
+}

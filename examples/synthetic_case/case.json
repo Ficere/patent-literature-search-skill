@@ -1,0 +1,82 @@
+{
+  "case_id": "SYN-PAT-01",
+  "question": "Resolve the target patent numbers, map the observed family, check claims, and find related patents and papers on solid electrolyte lithium batteries.",
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "number",
+      "value": "US 2021/0123456 A1",
+      "note": "publication number"
+    },
+    {
+      "id": "Q2",
+      "type": "number",
+      "value": "US 16/123,456",
+      "note": "application number"
+    },
+    {
+      "id": "Q3",
+      "type": "number",
+      "value": "US 11,123,456 B2",
+      "note": "grant number"
+    },
+    {
+      "id": "Q4",
+      "type": "number",
+      "value": "WO2021123456A1",
+      "note": "OCR-merged WO number"
+    },
+    {
+      "id": "Q5",
+      "type": "number",
+      "value": "US 2021/0888888 A1",
+      "note": "mis-filed number kind"
+    },
+    {
+      "id": "Q6",
+      "type": "topic",
+      "terms": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "synonyms": {
+        "solid electrolyte": [
+          "solid-state electrolyte"
+        ]
+      },
+      "ipc": [
+        "H01M10"
+      ],
+      "scope": "patents",
+      "top_k": 10
+    },
+    {
+      "id": "Q7",
+      "type": "topic",
+      "terms": [
+        "cathode active material",
+        "nickel"
+      ],
+      "scope": "all",
+      "top_k": 5
+    },
+    {
+      "id": "Q8",
+      "type": "topic",
+      "terms": [
+        "perovskite",
+        "solar cell"
+      ],
+      "scope": "all",
+      "top_k": 5
+    }
+  ],
+  "output_contract": {
+    "report": "search_report.md",
+    "candidates": "candidate_set.csv",
+    "findings": "findings.json",
+    "legal_status": "legal_status.json",
+    "code": "reproduce.sh",
+    "audit": "search_audit.md"
+  }
+}

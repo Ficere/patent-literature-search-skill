@@ -1,0 +1,898 @@
+{
+  "risks": [
+    {
+      "id": "R1",
+      "scope": "US11123456B2",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R2",
+      "scope": "US11123456B2",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R3",
+      "scope": "US11123456B2",
+      "flag": "missing_field:priority_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R4",
+      "scope": "US11123456B2",
+      "flag": "missing_field:filing_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R5",
+      "scope": "US11123456B2",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R6",
+      "scope": "US11123456B2",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R7",
+      "scope": "US11123456B2",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R8",
+      "scope": "US11123456B2",
+      "flag": "missing_field:abstract",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R9",
+      "scope": "US11123456B2",
+      "flag": "missing_field:claims",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R10",
+      "scope": "US11123456B2",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R11",
+      "scope": "US11123456B2",
+      "flag": "missing_field:publication_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R12",
+      "scope": "US11123456B2",
+      "flag": "missing_field:application_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R13",
+      "scope": "US11123456B2",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R14",
+      "scope": "US20210099999A1",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R15",
+      "scope": "US20210099999A1",
+      "flag": "no_text_layer",
+      "level": "high",
+      "evidence": "PDF text layer empty/insufficient; nothing extracted from it",
+      "manual_check": "run OCR with the runtime OCR tool (write text to work/extracted/<pdf>.txt) and re-run extract_corpus.py"
+    },
+    {
+      "id": "R16",
+      "scope": "US20210099999A1",
+      "flag": "no_text_layer",
+      "level": "high",
+      "evidence": "PDF text layer empty/insufficient; nothing extracted from it",
+      "manual_check": "run OCR with the runtime OCR tool (write text to work/extracted/<pdf>.txt) and re-run extract_corpus.py"
+    },
+    {
+      "id": "R17",
+      "scope": "US20210099999A1",
+      "flag": "claims_not_available",
+      "level": "medium",
+      "evidence": "no claims segmented from the provided text",
+      "manual_check": "retrieve the official claim text (or run OCR) before any scope discussion"
+    },
+    {
+      "id": "R18",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:assignee",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R19",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R20",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:priority_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R21",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:filing_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R22",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R23",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R24",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:ipc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R25",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R26",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:abstract",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R27",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:claims",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R28",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R29",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:grant_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R30",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:application_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R31",
+      "scope": "US20210099999A1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R32",
+      "scope": "WO2021123456A1",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R33",
+      "scope": "WO2021123456A1",
+      "flag": "ocr_boundary_merged_number",
+      "level": "medium",
+      "evidence": "claim/number boundary inferred from OCR-merged or merged text",
+      "manual_check": "compare the claim numbering and number formatting against the official patent document or OCR output"
+    },
+    {
+      "id": "R34",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:assignee",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R35",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R36",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:priority_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R37",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:filing_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R38",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R39",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R40",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R41",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:abstract",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R42",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:claims",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R43",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R44",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:grant_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R45",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:application_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R46",
+      "scope": "WO2021123456A1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R47",
+      "scope": "US10987654B1",
+      "flag": "legal_status_supplied_unverified",
+      "level": "medium",
+      "evidence": "status 'Expired' comes from a supplied non-official record",
+      "manual_check": "confirm the status and its effective date at the official register before relying on it"
+    },
+    {
+      "id": "R48",
+      "scope": "US10987654B1",
+      "flag": "missing_field:assignee",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R49",
+      "scope": "US10987654B1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R50",
+      "scope": "US10987654B1",
+      "flag": "missing_field:priority_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R51",
+      "scope": "US10987654B1",
+      "flag": "missing_field:filing_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R52",
+      "scope": "US10987654B1",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R53",
+      "scope": "US10987654B1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R54",
+      "scope": "US10987654B1",
+      "flag": "missing_field:ipc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R55",
+      "scope": "US10987654B1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R56",
+      "scope": "US10987654B1",
+      "flag": "missing_field:claims",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R57",
+      "scope": "US10987654B1",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R58",
+      "scope": "US10987654B1",
+      "flag": "missing_field:publication_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R59",
+      "scope": "US10987654B1",
+      "flag": "missing_field:application_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R60",
+      "scope": "US10987654B1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R61",
+      "scope": "US11123456B2#2",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R62",
+      "scope": "US11123456B2#2",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R63",
+      "scope": "US11123456B2#2",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R64",
+      "scope": "US11123456B2#2",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R65",
+      "scope": "US20210123456A1",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R66",
+      "scope": "US20210123456A1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R67",
+      "scope": "US20210123456A1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R68",
+      "scope": "US20210123456A1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R69",
+      "scope": "US20210123456A1",
+      "flag": "missing_field:grant_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R70",
+      "scope": "US20210123456A1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R71",
+      "scope": "EP3456789A1",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R72",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R73",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:filing_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R74",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R75",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R76",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R77",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:grant_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R78",
+      "scope": "EP3456789A1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R79",
+      "scope": "WO2021123456A1#2",
+      "flag": "legal_status_unknown",
+      "level": "medium",
+      "evidence": "no legal status data in the provided corpus",
+      "manual_check": "look up the current legal status at the official register (USPTO Patent Center / EPO Register / WIPO Patentscope) and record the query date"
+    },
+    {
+      "id": "R80",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R81",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R82",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R83",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R84",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:grant_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R85",
+      "scope": "WO2021123456A1#2",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R86",
+      "scope": "US20210888888A1",
+      "flag": "legal_status_supplied_unverified",
+      "level": "medium",
+      "evidence": "status 'Pending' comes from a supplied non-official record",
+      "manual_check": "confirm the status and its effective date at the official register before relying on it"
+    },
+    {
+      "id": "R87",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R88",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:priority_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R89",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R90",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:grant_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R91",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R92",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R93",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:publication_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R94",
+      "scope": "US20210888888A1",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R95",
+      "scope": "US10987654B1#2",
+      "flag": "legal_status_supplied_unverified",
+      "level": "medium",
+      "evidence": "status 'Active' comes from a supplied non-official record",
+      "manual_check": "confirm the status and its effective date at the official register before relying on it"
+    },
+    {
+      "id": "R96",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:inventors",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R97",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:publication_date",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R98",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:cpc",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R99",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:family",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R100",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:publication_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R101",
+      "scope": "US10987654B1#2",
+      "flag": "missing_field:priority_number",
+      "level": "low",
+      "evidence": "field not present in the provided corpus",
+      "manual_check": "obtain the field from the official register before relying on it"
+    },
+    {
+      "id": "R102",
+      "scope": "Q4",
+      "flag": "kind_confusion",
+      "level": "medium",
+      "evidence": "query looks like a WO publication but was found in the 'publication_number' field of this document (publication); publication / application / grant numbers are different identifiers",
+      "manual_check": "confirm whether 'WO2021123456A1' is an application, publication or grant number and re-query the matching kind"
+    },
+    {
+      "id": "R103",
+      "scope": "Q4",
+      "flag": "kind_confusion",
+      "level": "medium",
+      "evidence": "query looks like a WO publication but was found in the 'publication_number' field of this document (publication); publication / application / grant numbers are different identifiers",
+      "manual_check": "confirm whether 'WO2021123456A1' is an application, publication or grant number and re-query the matching kind"
+    },
+    {
+      "id": "R104",
+      "scope": "Q4",
+      "flag": "query_ocr_merged",
+      "level": "medium",
+      "evidence": "query number parsed with flag 'ocr_merged'",
+      "manual_check": "verify the number as written in the official bibliographic record"
+    },
+    {
+      "id": "R105",
+      "scope": "Q5",
+      "flag": "kind_confusion",
+      "level": "medium",
+      "evidence": "query looks like a US pre-grant publication but was found in the 'grant_number' field of this document (grant); publication / application / grant numbers are different identifiers",
+      "manual_check": "confirm whether 'US 2021/0888888 A1' is an application, publication or grant number and re-query the matching kind"
+    },
+    {
+      "id": "R106",
+      "scope": "Q8",
+      "flag": "topic_query_no_hit",
+      "level": "low",
+      "evidence": "no document in the provided corpus matched any query term under the scope/filters (corpus is finite; absence is not exhaustive)",
+      "manual_check": "broaden terms/synonyms or check IPC/CPC and assignee filters; consider searching an official database"
+    },
+    {
+      "id": "R107",
+      "scope": "global",
+      "flag": "family_not_exhaustive",
+      "level": "medium",
+      "evidence": "family links are observed links in the provided corpus only",
+      "manual_check": "confirm simple and extended family members at the official family register (e.g. EPO OPS / WIPO Patentscope)"
+    },
+    {
+      "id": "R108",
+      "scope": "global",
+      "flag": "claim_scope_not_assessed",
+      "level": "medium",
+      "evidence": "claim scope equality across family members/jurisdictions was not assessed",
+      "manual_check": "compare the official claim text of each member with a patent attorney; this output is not a legal opinion"
+    },
+    {
+      "id": "R109",
+      "scope": "global",
+      "flag": "finite_corpus_not_live_search",
+      "level": "medium",
+      "evidence": "searched a finite provided corpus, not a live database",
+      "manual_check": "for novelty/FTO/patentability conclusions perform a live search over official databases with a recorded query date and coverage"
+    },
+    {
+      "id": "R110",
+      "scope": "global",
+      "flag": "no_official_register_in_corpus",
+      "level": "medium",
+      "evidence": "no official legal-status register data was provided",
+      "manual_check": "retrieve current legal status from the official register for every patent relied upon"
+    },
+    {
+      "id": "R111",
+      "scope": "US10987654B1,US10987654B1#2",
+      "flag": "legal_status_conflict",
+      "level": "high",
+      "evidence": "sources in the provided corpus disagree on legal status: Expired (1 source(s)), Active (1 source(s))",
+      "manual_check": "resolve the conflicting legal-status values at the official register and record the authoritative source and date"
+    }
+  ],
+  "summary": {
+    "n": 111,
+    "high": 3,
+    "medium": 20,
+    "low": 88
+  }
+}

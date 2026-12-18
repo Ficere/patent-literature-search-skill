@@ -1,0 +1,29 @@
+{
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "number",
+      "value": "REPLACE_WITH_PATENT_NUMBER",
+      "note": "application / publication / grant / WO / EP number as written in the task"
+    },
+    {
+      "id": "Q2",
+      "type": "topic",
+      "terms": ["REPLACE_TERM_1", "REPLACE_TERM_2"],
+      "synonyms": {},
+      "ipc": [],
+      "assignee": "",
+      "scope": "patents",
+      "top_k": 10,
+      "exclude_terms": [],
+      "require_terms": [],
+      "note": "topic query"
+    }
+  ],
+  "query_date": "corpus as provided (no live query)",
+  "scope": "all",
+  "output_contract_map": {},
+  "report": {
+    "limitations": []
+  }
+}

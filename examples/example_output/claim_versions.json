@@ -1,0 +1,456 @@
+{
+  "patents": {
+    "US11123456B2": {
+      "doc_id": "US11123456B2",
+      "available": true,
+      "versions": [
+        {
+          "version": "US11123456B2_claims_v1",
+          "source_file": "US11123456B2.pdf",
+          "source_type": "official_facsimile",
+          "section_anchor": "US11123456B2.pdf#p1#b0",
+          "items": [
+            {
+              "number": 1,
+              "text": "A solid electrolyte composition comprising a lithium salt and a garnet-type oxide.",
+              "anchor": "US11123456B2.pdf#p1#b0"
+            },
+            {
+              "number": 2,
+              "text": "The composition of claim 1 wherein the oxide is Li7La3Zr2O12.",
+              "anchor": "US11123456B2.pdf#p1#b0"
+            },
+            {
+              "number": 3,
+              "text": "A battery comprising the composition of claim 1.",
+              "anchor": "US11123456B2.pdf#p1#b0"
+            }
+          ],
+          "flags": [],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "US20210099999A1": {
+      "doc_id": "US20210099999A1",
+      "available": false,
+      "versions": [],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. No claim text was available in the provided corpus for this document."
+    },
+    "WO2021123456A1": {
+      "doc_id": "WO2021123456A1",
+      "available": true,
+      "versions": [
+        {
+          "version": "WO2021123456A1_claims_v1",
+          "source_file": "WO2021123456A1.pdf",
+          "source_type": "official_facsimile",
+          "section_anchor": "WO2021123456A1.pdf#p1#b0",
+          "items": [
+            {
+              "number": 1,
+              "text": "A composite cathode active material comprising a nickel-rich layered oxide.",
+              "anchor": "WO2021123456A1.pdf#p1#b0"
+            },
+            {
+              "number": 2,
+              "text": "The cathode of claim 1 wherein the nickel content is at least 80 mol%.",
+              "anchor": "WO2021123456A1.pdf#p1#b0"
+            }
+          ],
+          "flags": [
+            "ocr_boundary_merged_number"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "US10987654B1": {
+      "doc_id": "US10987654B1",
+      "available": false,
+      "versions": [],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. No claim text was available in the provided corpus for this document."
+    },
+    "US11123456B2#2": {
+      "doc_id": "US11123456B2#2",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row0",
+          "items": [
+            {
+              "number": 1,
+              "text": "A solid electrolyte composition comprising a lithium salt and a garnet-type oxide.",
+              "anchor": "patent_records.json#row0"
+            },
+            {
+              "number": 2,
+              "text": "The composition of claim 1 wherein the oxide is Li7La3Zr2O12.",
+              "anchor": "patent_records.json#row0"
+            },
+            {
+              "number": 3,
+              "text": "A battery comprising the composition of claim 1.",
+              "anchor": "patent_records.json#row0"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "US20210123456A1": {
+      "doc_id": "US20210123456A1",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row1",
+          "items": [
+            {
+              "number": 1,
+              "text": "A solid electrolyte composition comprising a lithium salt and a garnet-type oxide.",
+              "anchor": "patent_records.json#row1"
+            },
+            {
+              "number": 2,
+              "text": "A battery comprising the composition of claim 1.",
+              "anchor": "patent_records.json#row1"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "EP3456789A1": {
+      "doc_id": "EP3456789A1",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row2",
+          "items": [
+            {
+              "number": 1,
+              "text": "A solid electrolyte composition comprising a garnet-type oxide.",
+              "anchor": "patent_records.json#row2"
+            },
+            {
+              "number": 2,
+              "text": "A battery cell comprising the solid electrolyte composition.",
+              "anchor": "patent_records.json#row2"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "WO2021123456A1#2": {
+      "doc_id": "WO2021123456A1#2",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row3",
+          "items": [
+            {
+              "number": 1,
+              "text": "A composite cathode active material comprising a nickel-rich layered oxide.",
+              "anchor": "patent_records.json#row3"
+            },
+            {
+              "number": 2,
+              "text": "The cathode of claim 1 wherein the nickel content is at least 80 mol%.",
+              "anchor": "patent_records.json#row3"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "US20210888888A1": {
+      "doc_id": "US20210888888A1",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row4",
+          "items": [
+            {
+              "number": 1,
+              "text": "A solid electrolyte membrane comprising a polymer matrix.",
+              "anchor": "patent_records.json#row4"
+            },
+            {
+              "number": 2,
+              "text": "The membrane of claim 1 having a thickness below 30 micrometers.",
+              "anchor": "patent_records.json#row4"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    },
+    "US10987654B1#2": {
+      "doc_id": "US10987654B1#2",
+      "available": true,
+      "versions": [
+        {
+          "version": "record_claims",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "section_anchor": "patent_records.json#row5",
+          "items": [
+            {
+              "number": 1,
+              "text": "A lithium metal anode comprising a protection layer.",
+              "anchor": "patent_records.json#row5"
+            },
+            {
+              "number": 2,
+              "text": "The anode of claim 1 wherein the protection layer comprises a fluoride.",
+              "anchor": "patent_records.json#row5"
+            }
+          ],
+          "flags": [
+            "claims_section_heading_not_found"
+          ],
+          "note": "claims as present in this source; text is quoted, not re-written"
+        }
+      ],
+      "scope_comparison": "not_asserted",
+      "note": "Claim scope was not compared or equated across documents/versions; use the source-located claim text of the specific version. "
+    }
+  },
+  "by_number": {
+    "US11123456B2": {
+      "versions": [
+        {
+          "doc_id": "US11123456B2.pdf",
+          "version": "US11123456B2_claims_v1",
+          "source_type": "official_facsimile",
+          "n_claims": 3,
+          "flags": []
+        },
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 3,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "WO2021123456A1": {
+      "versions": [
+        {
+          "doc_id": "WO2021123456A1.pdf",
+          "version": "WO2021123456A1_claims_v1",
+          "source_type": "official_facsimile",
+          "n_claims": 2,
+          "flags": [
+            "ocr_boundary_merged_number"
+          ]
+        },
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US10987654B1": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US16/123456": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 3,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        },
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US20210123456A1": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 3,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        },
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "EP201912345": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "EP3456789A1": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "WO2020123456A1": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US17/555000": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US20210888888A1": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    },
+    "US15/987654": {
+      "versions": [
+        {
+          "doc_id": "patent_records.json",
+          "version": "record_claims",
+          "source_type": "supplied_record",
+          "n_claims": 2,
+          "flags": [
+            "claims_section_heading_not_found"
+          ]
+        }
+      ],
+      "scope_comparison": "not_asserted"
+    }
+  }
+}

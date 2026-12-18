@@ -1,0 +1,1201 @@
+{
+  "queries": {
+    "Q1": {
+      "id": "Q1",
+      "type": "number",
+      "input": "US 2021/0123456 A1",
+      "parsed": {
+        "canonical": "US20210123456A1",
+        "kind": "publication",
+        "form": "US 2021/0123456 A1",
+        "country": "US",
+        "number": "20210123456",
+        "flags": [],
+        "notes": [],
+        "valid": true
+      },
+      "variants_tried": [
+        "US20210123456A1",
+        "US 2021/0123456 A1",
+        "US20210123456"
+      ],
+      "n_docs_considered": 12,
+      "candidates": [
+        {
+          "doc_id": "US11123456B2#2",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "publication_number",
+          "matched_canonical": "US20210123456A1",
+          "match_type": "field",
+          "anchor": "patent_records.json#row0",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 2021/0123456 A1",
+              "matched_as": "US20210123456A1",
+              "field": "publication_number",
+              "anchor": "patent_records.json#row0",
+              "snippet": ": [\"H01M10/0562\", \"H01M4/62\"] family: [\"US 2021/0123456 A1\", \"EP 3 456 789 A1\"] numbers: US 2021/0123456 A1 -> US20210123456A1; US 16/123,456 -> US16/123456; US 11,123,456 B2 -> US11123456B2"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ],
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "publication_number",
+          "matched_canonical": "US20210123456A1",
+          "match_type": "field",
+          "anchor": "patent_records.json#row1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 2021/0123456 A1",
+              "matched_as": "US20210123456A1",
+              "field": "publication_number",
+              "anchor": "patent_records.json#row1",
+              "snippet": "] family: [\"US 11,123,456 B2\"] numbers: US 2021/0123456 A1 -> US20210123456A1; US 16/123,456 -> US16/123456"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "family_link",
+          "matched_canonical": "US20210123456A1",
+          "match_type": "family_link",
+          "anchor": "patent_records.json#row2",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 2021/0123456 A1",
+              "matched_as": "US20210123456A1",
+              "field": "family_link",
+              "anchor": "patent_records.json#row2",
+              "snippet": "ition.\"] ipc: [\"H01M10/0562\"] family: [\"US 2021/0123456 A1\"] numbers: EP 3 456 789 A1 -> EP3456789A1; EP 20191234.5 -> EP201912345"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "EP3456789A1"
+            ],
+            "application_number": [
+              "EP201912345"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 3,
+      "no_hit_reason": null,
+      "limitations": [
+        "matched against the provided corpus only; number kind (application/publication/grant) is reported explicitly"
+      ]
+    },
+    "Q2": {
+      "id": "Q2",
+      "type": "number",
+      "input": "US 16/123,456",
+      "parsed": {
+        "canonical": "US16/123456",
+        "kind": "application",
+        "form": "US 16/123456",
+        "country": "US",
+        "number": "16123456",
+        "flags": [],
+        "notes": [],
+        "valid": true
+      },
+      "variants_tried": [
+        "US16/123456",
+        "US 16/123456",
+        "US 16/123,456",
+        "US16123456"
+      ],
+      "n_docs_considered": 12,
+      "candidates": [
+        {
+          "doc_id": "US11123456B2",
+          "doc_type": "patent_facsimile",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "US11123456B2.pdf",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "family_link",
+          "matched_canonical": "US16/123456",
+          "match_type": "family_link",
+          "anchor": "patent_records.json#row1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 16/123,456",
+              "matched_as": "US16/123456",
+              "field": "family_link",
+              "anchor": "patent_records.json#row1",
+              "snippet": ""
+            }
+          ],
+          "numbers": {
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US11123456B2#2",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "application_number",
+          "matched_canonical": "US16/123456",
+          "match_type": "field",
+          "anchor": "patent_records.json#row0",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 16/123,456",
+              "matched_as": "US16/123456",
+              "field": "application_number",
+              "anchor": "patent_records.json#row0",
+              "snippet": " US 2021/0123456 A1 -> US20210123456A1; US 16/123,456 -> US16/123456; US 11,123,456 B2 -> US11123456B2"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ],
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "application_number",
+          "matched_canonical": "US16/123456",
+          "match_type": "field",
+          "anchor": "patent_records.json#row1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 16/123,456",
+              "matched_as": "US16/123456",
+              "field": "application_number",
+              "anchor": "patent_records.json#row1",
+              "snippet": " US 2021/0123456 A1 -> US20210123456A1; US 16/123,456 -> US16/123456"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 3,
+      "no_hit_reason": null,
+      "limitations": [
+        "matched against the provided corpus only; number kind (application/publication/grant) is reported explicitly"
+      ]
+    },
+    "Q3": {
+      "id": "Q3",
+      "type": "number",
+      "input": "US 11,123,456 B2",
+      "parsed": {
+        "canonical": "US11123456B2",
+        "kind": "grant",
+        "form": "US 11,123,456 B2",
+        "country": "US",
+        "number": "11123456",
+        "flags": [],
+        "notes": [],
+        "valid": true
+      },
+      "variants_tried": [
+        "US11123456B2",
+        "US 11,123,456 B2",
+        "US11123456"
+      ],
+      "n_docs_considered": 12,
+      "candidates": [
+        {
+          "doc_id": "US11123456B2",
+          "doc_type": "patent_facsimile",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "US11123456B2.pdf",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "grant_number",
+          "matched_canonical": "US11123456B2",
+          "match_type": "field",
+          "anchor": "US11123456B2.pdf#p1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 11,123,456 B2",
+              "matched_as": "US11123456B2",
+              "field": "grant_number",
+              "anchor": "US11123456B2.pdf#p1",
+              "snippet": ""
+            }
+          ],
+          "numbers": {
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "DOC-paper_review",
+          "doc_type": "scientific_paper",
+          "title": "Solid-state electrolytes for lithium batteries: a review",
+          "source_file": "paper_review.txt",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "text_mention",
+          "matched_canonical": "US11123456B2",
+          "match_type": "text_mention",
+          "anchor": "paper_review.txt#p1#b1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 11,123,456 B2",
+              "matched_as": "US11123456B2",
+              "field": "text_mention",
+              "anchor": "paper_review.txt#p1#b1",
+              "snippet": "ns with polymer membranes and discusses US 11,123,456 B2 as an example."
+            }
+          ],
+          "numbers": {},
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US11123456B2#2",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "grant_number",
+          "matched_canonical": "US11123456B2",
+          "match_type": "field",
+          "anchor": "patent_records.json#row0",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 11,123,456 B2",
+              "matched_as": "US11123456B2",
+              "field": "grant_number",
+              "anchor": "patent_records.json#row0",
+              "snippet": "123456A1; US 16/123,456 -> US16/123456; US 11,123,456 B2 -> US11123456B2"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ],
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "family_link",
+          "matched_canonical": "US11123456B2",
+          "match_type": "family_link",
+          "anchor": "patent_records.json#row1",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 11,123,456 B2",
+              "matched_as": "US11123456B2",
+              "field": "family_link",
+              "anchor": "patent_records.json#row1",
+              "snippet": "aim 1.\"] ipc: [\"H01M10/0562\"] family: [\"US 11,123,456 B2\"] numbers: US 2021/0123456 A1 -> US20210123456A1; US 16/123,456 -> US16/123456"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "family_link",
+          "matched_canonical": "US11123456B2",
+          "match_type": "family_link",
+          "anchor": "patent_records.json#row0",
+          "kind_confusion": false,
+          "kind_note": null,
+          "evidence": [
+            {
+              "term": "US 11,123,456 B2",
+              "matched_as": "US11123456B2",
+              "field": "family_link",
+              "anchor": "patent_records.json#row0",
+              "snippet": ""
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "EP3456789A1"
+            ],
+            "application_number": [
+              "EP201912345"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 5,
+      "no_hit_reason": null,
+      "limitations": [
+        "matched against the provided corpus only; number kind (application/publication/grant) is reported explicitly"
+      ]
+    },
+    "Q4": {
+      "id": "Q4",
+      "type": "number",
+      "input": "WO2021123456A1",
+      "parsed": {
+        "canonical": "WO2021123456A1",
+        "kind": "wo",
+        "form": "WO 2021/123456 A1",
+        "country": "WO",
+        "number": "2021123456",
+        "flags": [
+          "ocr_merged"
+        ],
+        "notes": [
+          "WO number has no separator between year and serial (OCR-merged form retained)"
+        ],
+        "valid": true
+      },
+      "variants_tried": [
+        "WO2021123456A1",
+        "WO 2021/123456 A1",
+        "WO2021123456"
+      ],
+      "n_docs_considered": 12,
+      "candidates": [
+        {
+          "doc_id": "WO2021123456A1",
+          "doc_type": "patent_facsimile",
+          "title": "Composite cathode active material for lithium batteries",
+          "source_file": "WO2021123456A1.pdf",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "publication_number",
+          "matched_canonical": "WO2021123456A1",
+          "match_type": "field",
+          "anchor": "WO2021123456A1.pdf#p1",
+          "kind_confusion": true,
+          "kind_note": "query looks like a WO publication but was found in the 'publication_number' field of this document (publication); publication / application / grant numbers are different identifiers",
+          "evidence": [
+            {
+              "term": "WO2021123456A1",
+              "matched_as": "WO2021123456A1",
+              "field": "publication_number",
+              "anchor": "WO2021123456A1.pdf#p1",
+              "snippet": ""
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "WO2021123456A1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "WO2021123456A1#2",
+          "doc_type": "patent_record",
+          "title": "Composite cathode active material for lithium batteries",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "publication_number",
+          "matched_canonical": "WO2021123456A1",
+          "match_type": "field",
+          "anchor": "patent_records.json#row3",
+          "kind_confusion": true,
+          "kind_note": "query looks like a WO publication but was found in the 'publication_number' field of this document (publication); publication / application / grant numbers are different identifiers",
+          "evidence": [
+            {
+              "term": "WO2021123456A1",
+              "matched_as": "WO2021123456A1",
+              "field": "publication_number",
+              "anchor": "patent_records.json#row3",
+              "snippet": "01M4/62\"] numbers: WO 2021/123456 A1 -> WO2021123456A1; WO 2020/123456 -> WO2020123456A1"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "WO2021123456A1"
+            ],
+            "application_number": [
+              "WO2020123456A1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 2,
+      "no_hit_reason": null,
+      "limitations": [
+        "matched against the provided corpus only; number kind (application/publication/grant) is reported explicitly"
+      ]
+    },
+    "Q5": {
+      "id": "Q5",
+      "type": "number",
+      "input": "US 2021/0888888 A1",
+      "parsed": {
+        "canonical": "US20210888888A1",
+        "kind": "publication",
+        "form": "US 2021/0888888 A1",
+        "country": "US",
+        "number": "20210888888",
+        "flags": [],
+        "notes": [],
+        "valid": true
+      },
+      "variants_tried": [
+        "US20210888888A1",
+        "US 2021/0888888 A1",
+        "US20210888888"
+      ],
+      "n_docs_considered": 12,
+      "candidates": [
+        {
+          "doc_id": "US20210888888A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte membrane and method of manufacture",
+          "source_file": "patent_records.json",
+          "score": 1.0,
+          "coverage": 1.0,
+          "matched_field": "grant_number",
+          "matched_canonical": "US20210888888A1",
+          "match_type": "field",
+          "anchor": "patent_records.json#row4",
+          "kind_confusion": true,
+          "kind_note": "query looks like a US pre-grant publication but was found in the 'grant_number' field of this document (grant); publication / application / grant numbers are different identifiers",
+          "evidence": [
+            {
+              "term": "US 2021/0888888 A1",
+              "matched_as": "US20210888888A1",
+              "field": "grant_number",
+              "anchor": "patent_records.json#row4",
+              "snippet": " numbers: US 17/555,000 -> US17/555000; US 2021/0888888 A1 -> US20210888888A1"
+            }
+          ],
+          "numbers": {
+            "application_number": [
+              "US17/555000"
+            ],
+            "grant_number": [
+              "US20210888888A1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 1,
+      "no_hit_reason": null,
+      "limitations": [
+        "matched against the provided corpus only; number kind (application/publication/grant) is reported explicitly"
+      ]
+    },
+    "Q6": {
+      "id": "Q6",
+      "type": "topic",
+      "query": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "params": {
+        "synonyms": {
+          "solid electrolyte": [
+            "solid-state electrolyte"
+          ]
+        },
+        "ipc": [
+          "H01M10"
+        ],
+        "scope": "patents",
+        "top_k": 10
+      },
+      "n_docs_considered": 5,
+      "n_docs_in_scope": 10,
+      "candidates": [
+        {
+          "doc_id": "US11123456B2#2",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "score": 7.2,
+          "raw_score": 7.2,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "matched_as": "solid electrolyte",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "matched_as": "lithium",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ],
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US20210123456A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "score": 7.2,
+          "raw_score": 7.2,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "matched_as": "solid electrolyte",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row1",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "matched_as": "lithium",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row1",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "US20210123456A1"
+            ],
+            "application_number": [
+              "US16/123456"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "EP3456789A1",
+          "doc_type": "patent_record",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "score": 7.0,
+          "raw_score": 7.0,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "matched_as": "solid electrolyte",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row2",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "matched_as": "lithium",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.4,
+              "anchor": "patent_records.json#row2",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "EP3456789A1"
+            ],
+            "application_number": [
+              "EP201912345"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US11123456B2",
+          "doc_type": "patent_facsimile",
+          "title": "Solid electrolyte composition for lithium secondary battery",
+          "source_file": "US11123456B2.pdf",
+          "source_type": "official_facsimile",
+          "score": 6.8,
+          "raw_score": 6.8,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "solid electrolyte",
+              "matched_as": "solid electrolyte",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.4,
+              "anchor": "US11123456B2.pdf#p1#b0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            },
+            {
+              "term": "lithium",
+              "matched_as": "lithium",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.4,
+              "anchor": "US11123456B2.pdf#p1#b0",
+              "snippet": "Solid electrolyte composition for lithium secondary battery"
+            }
+          ],
+          "numbers": {
+            "grant_number": [
+              "US11123456B2"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "US10987654B1#2",
+          "doc_type": "patent_record",
+          "title": "Lithium metal anode protection layer",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "score": 2.88,
+          "raw_score": 3.6,
+          "coverage": 0.5,
+          "matched_terms": 1,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "lithium",
+              "matched_as": "lithium",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row5",
+              "snippet": "Lithium metal anode protection layer"
+            }
+          ],
+          "numbers": {
+            "application_number": [
+              "US15/987654"
+            ],
+            "grant_number": [
+              "US10987654B1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 5,
+      "n_excluded_by_screening": 0,
+      "filtered_out": [
+        {
+          "doc_id": "US20210099999A1",
+          "reason": "no IPC/CPC code starting with ['H01M10'] (codes seen: [])"
+        },
+        {
+          "doc_id": "WO2021123456A1",
+          "reason": "no IPC/CPC code starting with ['H01M10'] (codes seen: ['H01M4/525'])"
+        },
+        {
+          "doc_id": "US10987654B1",
+          "reason": "no IPC/CPC code starting with ['H01M10'] (codes seen: [])"
+        },
+        {
+          "doc_id": "WO2021123456A1#2",
+          "reason": "no IPC/CPC code starting with ['H01M10'] (codes seen: ['H01M4/525', 'H01M4/62'])"
+        },
+        {
+          "doc_id": "US20210888888A1",
+          "reason": "no IPC/CPC code starting with ['H01M10'] (codes seen: ['H01M50/403'])"
+        }
+      ],
+      "no_hit_reason": null,
+      "limitations": [
+        "searched the provided corpus only (12 documents); not a live database query"
+      ]
+    },
+    "Q7": {
+      "id": "Q7",
+      "type": "topic",
+      "query": [
+        "cathode active material",
+        "nickel"
+      ],
+      "params": {
+        "scope": "all",
+        "top_k": 5
+      },
+      "n_docs_considered": 12,
+      "n_docs_in_scope": 12,
+      "candidates": [
+        {
+          "doc_id": "WO2021123456A1#2",
+          "doc_type": "patent_record",
+          "title": "Composite cathode active material for lithium batteries",
+          "source_file": "patent_records.json",
+          "source_type": "supplied_record",
+          "score": 6.0,
+          "raw_score": 6.0,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "matched_as": "cathode active material",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.6,
+              "anchor": "patent_records.json#row3",
+              "snippet": "Composite cathode active material for lithium batteries"
+            },
+            {
+              "term": "nickel",
+              "matched_as": "nickel",
+              "is_synonym": false,
+              "field": "abstract",
+              "weight": 2.0,
+              "gain": 2.4,
+              "anchor": "patent_records.json#row3",
+              "snippet": "A nickel-rich composite cathode active material for lithium batteries."
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "WO2021123456A1"
+            ],
+            "application_number": [
+              "WO2020123456A1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "WO2021123456A1",
+          "doc_type": "patent_facsimile",
+          "title": "Composite cathode active material for lithium batteries",
+          "source_file": "WO2021123456A1.pdf",
+          "source_type": "official_facsimile",
+          "score": 5.6,
+          "raw_score": 5.6,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "matched_as": "cathode active material",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.4,
+              "anchor": "WO2021123456A1.pdf#p1#b0",
+              "snippet": "Composite cathode active material for lithium batteries"
+            },
+            {
+              "term": "nickel",
+              "matched_as": "nickel",
+              "is_synonym": false,
+              "field": "claims",
+              "weight": 2.0,
+              "gain": 2.2,
+              "anchor": "WO2021123456A1.pdf#p1#b0",
+              "snippet": "A composite cathode active material comprising a nickel-rich layered oxide."
+            }
+          ],
+          "numbers": {
+            "publication_number": [
+              "WO2021123456A1"
+            ]
+          },
+          "excluded": false,
+          "excluded_reason": null
+        },
+        {
+          "doc_id": "DOC-paper_cathode",
+          "doc_type": "scientific_paper",
+          "title": "Nickel-rich layered cathodes for lithium batteries",
+          "source_file": "paper_cathode.txt",
+          "source_type": "scientific_paper",
+          "score": 4.2,
+          "raw_score": 4.2,
+          "coverage": 1.0,
+          "matched_terms": 2,
+          "n_terms": 2,
+          "evidence": [
+            {
+              "term": "cathode active material",
+              "matched_as": "cathode active material",
+              "is_synonym": false,
+              "field": "description",
+              "weight": 1.0,
+              "gain": 1.0,
+              "anchor": "paper_cathode.txt#p1#b0",
+              "snippet": "Nickel-rich layered cathodes for lithium batteries Abstract: Nickel-rich cathode active materials increase energy density."
+            },
+            {
+              "term": "nickel",
+              "matched_as": "nickel",
+              "is_synonym": false,
+              "field": "title",
+              "weight": 3.0,
+              "gain": 3.2,
+              "anchor": "paper_cathode.txt#p1#b0",
+              "snippet": "Nickel-rich layered cathodes for lithium batteries"
+            }
+          ],
+          "numbers": {},
+          "excluded": false,
+          "excluded_reason": null
+        }
+      ],
+      "n_candidates_total": 3,
+      "n_excluded_by_screening": 0,
+      "filtered_out": [],
+      "no_hit_reason": null,
+      "limitations": [
+        "searched the provided corpus only (12 documents); not a live database query"
+      ]
+    },
+    "Q8": {
+      "id": "Q8",
+      "type": "topic",
+      "query": [
+        "perovskite",
+        "solar cell"
+      ],
+      "params": {
+        "scope": "all",
+        "top_k": 5
+      },
+      "n_docs_considered": 12,
+      "n_docs_in_scope": 12,
+      "candidates": [],
+      "n_candidates_total": 0,
+      "n_excluded_by_screening": 0,
+      "filtered_out": [],
+      "no_hit_reason": "no document in the provided corpus matched any query term under the scope/filters (corpus is finite; absence is not exhaustive)",
+      "limitations": [
+        "searched the provided corpus only (12 documents); not a live database query"
+      ]
+    }
+  },
+  "order": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8"
+  ],
+  "query_log": [
+    {
+      "query_id": "Q1",
+      "type": "number",
+      "input": "US 2021/0123456 A1",
+      "normalized": "US20210123456A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": "publication number"
+    },
+    {
+      "query_id": "Q2",
+      "type": "number",
+      "input": "US 16/123,456",
+      "normalized": "US16/123456",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": "application number"
+    },
+    {
+      "query_id": "Q3",
+      "type": "number",
+      "input": "US 11,123,456 B2",
+      "normalized": "US11123456B2",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 5,
+      "no_hit": false,
+      "note": "grant number"
+    },
+    {
+      "query_id": "Q4",
+      "type": "number",
+      "input": "WO2021123456A1",
+      "normalized": "WO2021123456A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 2,
+      "no_hit": false,
+      "note": "OCR-merged WO number"
+    },
+    {
+      "query_id": "Q5",
+      "type": "number",
+      "input": "US 2021/0888888 A1",
+      "normalized": "US20210888888A1",
+      "terms": null,
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": null,
+      "n_docs_considered": 12,
+      "n_results": 1,
+      "no_hit": false,
+      "note": "mis-filed number kind"
+    },
+    {
+      "query_id": "Q6",
+      "type": "topic",
+      "input": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "normalized": null,
+      "terms": [
+        "solid electrolyte",
+        "lithium"
+      ],
+      "synonyms": {
+        "solid electrolyte": [
+          "solid-state electrolyte"
+        ]
+      },
+      "ipc": [
+        "H01M10"
+      ],
+      "assignee": null,
+      "scope": "patents",
+      "top_k": 10,
+      "n_docs_considered": 5,
+      "n_results": 5,
+      "no_hit": false,
+      "note": null
+    },
+    {
+      "query_id": "Q7",
+      "type": "topic",
+      "input": [
+        "cathode active material",
+        "nickel"
+      ],
+      "normalized": null,
+      "terms": [
+        "cathode active material",
+        "nickel"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": 5,
+      "n_docs_considered": 12,
+      "n_results": 3,
+      "no_hit": false,
+      "note": null
+    },
+    {
+      "query_id": "Q8",
+      "type": "topic",
+      "input": [
+        "perovskite",
+        "solar cell"
+      ],
+      "normalized": null,
+      "terms": [
+        "perovskite",
+        "solar cell"
+      ],
+      "synonyms": null,
+      "ipc": null,
+      "assignee": null,
+      "scope": "all",
+      "top_k": 5,
+      "n_docs_considered": 12,
+      "n_results": 0,
+      "no_hit": true,
+      "note": null
+    }
+  ],
+  "query_date": "not_recorded (corpus as provided)",
+  "scope": "Search runs over the finite corpus extracted from the provided /input files only. No live patent database or web search was performed; observed family links are not exhaustive; legal status is reported only from official-register data present in the corpus.",
+  "plan_scope": "all",
+  "n_documents": 12
+}

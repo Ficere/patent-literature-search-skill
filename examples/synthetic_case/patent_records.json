@@ -1,0 +1,133 @@
+{
+  "license": "CC-BY-4.0 (synthetic demo data)",
+  "source_type": "supplied_record",
+  "patents": [
+    {
+      "publication_number": "US 2021/0123456 A1",
+      "application_number": "US 16/123,456",
+      "grant_number": "US 11,123,456 B2",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "assignee": "Apex Energy Labs",
+      "inventors": [
+        "A. Rivera",
+        "M. Chen"
+      ],
+      "priority_date": "2019-03-15",
+      "filing_date": "2020-03-13",
+      "grant_date": "2023-05-02",
+      "ipc": [
+        "H01M10/0562",
+        "H01M4/62"
+      ],
+      "abstract": "A solid electrolyte composition for lithium batteries with improved ionic conductivity.",
+      "claims": [
+        "A solid electrolyte composition comprising a lithium salt and a garnet-type oxide.",
+        "The composition of claim 1 wherein the oxide is Li7La3Zr2O12.",
+        "A battery comprising the composition of claim 1."
+      ],
+      "family": [
+        "US 2021/0123456 A1",
+        "EP 3 456 789 A1"
+      ]
+    },
+    {
+      "publication_number": "US 2021/0123456 A1",
+      "application_number": "US 16/123,456",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "assignee": "Apex Energy Labs",
+      "priority_date": "2019-03-15",
+      "filing_date": "2020-03-13",
+      "publication_date": "2021-04-29",
+      "ipc": [
+        "H01M10/0562"
+      ],
+      "abstract": "A solid electrolyte composition for lithium secondary battery applications.",
+      "claims": [
+        "A solid electrolyte composition comprising a lithium salt and a garnet-type oxide.",
+        "A battery comprising the composition of claim 1."
+      ],
+      "family": [
+        "US 11,123,456 B2"
+      ]
+    },
+    {
+      "publication_number": "EP 3 456 789 A1",
+      "application_number": "EP 20191234.5",
+      "title": "Solid electrolyte composition for lithium secondary battery",
+      "assignee": "Apex Energy Labs",
+      "priority_date": "2019-03-15",
+      "ipc": [
+        "H01M10/0562"
+      ],
+      "abstract": "Solid electrolyte composition for lithium battery cells.",
+      "claims": [
+        "A solid electrolyte composition comprising a garnet-type oxide.",
+        "A battery cell comprising the solid electrolyte composition."
+      ],
+      "family": [
+        "US 2021/0123456 A1"
+      ]
+    },
+    {
+      "publication_number": "WO 2021/123456 A1",
+      "application_number": "WO 2020/123456",
+      "title": "Composite cathode active material for lithium batteries",
+      "assignee": "Northwind Battery",
+      "priority_date": "2019-12-10",
+      "filing_date": "2020-12-09",
+      "publication_date": "2021-06-24",
+      "ipc": [
+        "H01M4/525",
+        "H01M4/62"
+      ],
+      "abstract": "A nickel-rich composite cathode active material for lithium batteries.",
+      "claims": [
+        "A composite cathode active material comprising a nickel-rich layered oxide.",
+        "The cathode of claim 1 wherein the nickel content is at least 80 mol%."
+      ]
+    },
+    {
+      "application_number": "US 17/555,000",
+      "grant_number": "US 2021/0888888 A1",
+      "title": "Solid electrolyte membrane and method of manufacture",
+      "assignee": "Northwind Battery",
+      "filing_date": "2021-12-01",
+      "ipc": [
+        "H01M50/403"
+      ],
+      "abstract": "A solid electrolyte membrane for lithium batteries and a method of manufacture.",
+      "claims": [
+        "A solid electrolyte membrane comprising a polymer matrix.",
+        "The membrane of claim 1 having a thickness below 30 micrometers."
+      ],
+      "legal_status": {
+        "value": "Pending",
+        "date": "2024-01-15"
+      },
+      "legal_status_source": "supplied record (not an official register)"
+    },
+    {
+      "grant_number": "US 10,987,654 B1",
+      "application_number": "US 15/987,654",
+      "title": "Lithium metal anode protection layer",
+      "assignee": "Northwind Battery",
+      "priority_date": "2018-02-20",
+      "filing_date": "2019-02-19",
+      "grant_date": "2021-03-02",
+      "ipc": [
+        "H01M4/134",
+        "H01M10/0525"
+      ],
+      "abstract": "A protection layer for lithium metal anodes in rechargeable batteries.",
+      "claims": [
+        "A lithium metal anode comprising a protection layer.",
+        "The anode of claim 1 wherein the protection layer comprises a fluoride."
+      ],
+      "legal_status": {
+        "value": "Active",
+        "date": "2024-02-01"
+      },
+      "legal_status_source": "supplied record (not an official register)"
+    }
+  ]
+}

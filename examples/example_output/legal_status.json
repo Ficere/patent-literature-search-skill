@@ -1,0 +1,149 @@
+{
+  "documents": {
+    "US11123456B2": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "US11123456B2",
+      "source_file": "US11123456B2.pdf"
+    },
+    "US20210099999A1": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "US20210099999A1",
+      "source_file": "US20210099999A1.pdf"
+    },
+    "WO2021123456A1": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "WO2021123456A1",
+      "source_file": "WO2021123456A1.pdf"
+    },
+    "US10987654B1": {
+      "value": "Expired",
+      "official": false,
+      "as_of": "2023-06-30",
+      "source_type": "supplied_record",
+      "anchor": "legal_notes.json#row0",
+      "status": "supplied_unverified",
+      "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it",
+      "doc_id": "US10987654B1",
+      "source_file": "legal_notes.json"
+    },
+    "DOC-paper_cathode": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "DOC-paper_cathode",
+      "source_file": "paper_cathode.txt"
+    },
+    "DOC-paper_review": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "DOC-paper_review",
+      "source_file": "paper_review.txt"
+    },
+    "US11123456B2#2": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "US11123456B2#2",
+      "source_file": "patent_records.json"
+    },
+    "US20210123456A1": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "US20210123456A1",
+      "source_file": "patent_records.json"
+    },
+    "EP3456789A1": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "EP3456789A1",
+      "source_file": "patent_records.json"
+    },
+    "WO2021123456A1#2": {
+      "status": "unknown",
+      "value": null,
+      "official": false,
+      "anchor": null,
+      "reason": "no legal status data in the provided corpus; current official legal status not verified",
+      "doc_id": "WO2021123456A1#2",
+      "source_file": "patent_records.json"
+    },
+    "US20210888888A1": {
+      "value": "Pending",
+      "official": false,
+      "as_of": "2024-01-15",
+      "source_type": "supplied_record",
+      "anchor": "patent_records.json#row4",
+      "status": "supplied_unverified",
+      "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it",
+      "doc_id": "US20210888888A1",
+      "source_file": "patent_records.json"
+    },
+    "US10987654B1#2": {
+      "value": "Active",
+      "official": false,
+      "as_of": "2024-02-01",
+      "source_type": "supplied_record",
+      "anchor": "patent_records.json#row5",
+      "status": "supplied_unverified",
+      "reason": "legal status comes from a supplied (non-official) record; verify at the official register before relying on it",
+      "doc_id": "US10987654B1#2",
+      "source_file": "patent_records.json"
+    }
+  },
+  "conflicts": [
+    {
+      "number": "US10987654B1",
+      "doc_ids": [
+        "US10987654B1",
+        "US10987654B1#2"
+      ],
+      "values": {
+        "Expired": [
+          {
+            "doc_id": "US10987654B1",
+            "status": "supplied_unverified",
+            "official": false,
+            "anchor": "legal_notes.json#row0"
+          }
+        ],
+        "Active": [
+          {
+            "doc_id": "US10987654B1#2",
+            "status": "supplied_unverified",
+            "official": false,
+            "anchor": "patent_records.json#row5"
+          }
+        ]
+      },
+      "note": "sources in the provided corpus disagree on legal status; treat as unresolved and verify at the official register"
+    }
+  ],
+  "official_register_available": false,
+  "policy": "Legal status is stated only when official-register data is present in the provided corpus; supplied records are marked supplied_unverified, otherwise unknown. No live status lookup was performed.",
+  "as_of": "as provided; not a live check"
+}
